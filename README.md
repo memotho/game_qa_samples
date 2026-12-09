@@ -1,0 +1,1 @@
+This repository is a manual testing refresher for a game QA jobs.
