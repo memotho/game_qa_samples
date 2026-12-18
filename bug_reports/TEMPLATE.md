@@ -1,5 +1,6 @@
 Title:              [Area] <symptom> when <trigger>
-Build / Platform:   <build number> / <device, OS version>
+Build:              <build number>
+Platform:           <device, OS version>
 Severity:           Critical | Major | Minor | Trivial
 Reproducibility:    <x/y attempts>
 Preconditions:      ...
