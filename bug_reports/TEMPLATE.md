@@ -2,6 +2,7 @@ Title:              [Area] <symptom> when <trigger>
 Build:              <build number>
 Platform:           <device, OS version>
 Severity:           Critical | Major | Minor | Trivial
+Priority:           (suggested) High | Medium | Low
 Reproducibility:    <x/y attempts>
 Preconditions:      ...
 Steps to reproduce:
